@@ -2,7 +2,8 @@
 
 I'm **Heran Liu**, a first-year master's student in Computer Technology at **Peking University**, advised by **[Prof. Hui Zhang](https://econ.pku.edu.cn/szdw/zzjs/ybjs/sjjxx/50170econ327512.htm)**. I earned my bachelor's degree from **Renmin University of China**.
 
-My research focuses on **LLM reasoning, AI agents, and quantitative finance**.<br>
+My research focuses on **LLM reasoning, AI agents, and quantitative finance**.
+
 My first-author publications include work at **AAAI**.
 
 I've also contributed to [OpenClaw](https://github.com/openclaw/openclaw/pull/161964), [RAGFlow](https://github.com/infiniflow/ragflow/pull/20850), [DeerFlow](https://github.com/bytedance/deer-flow/pull/6573), and [Mooncake](https://github.com/kvcache-ai/Mooncake/pull/4603).
