@@ -12,18 +12,6 @@ USER = "heranliu"
 COLOR = "blue"
 DAY = timedelta(days=1)
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
-# Keep the text at the old 306px display size while the chart scales to half the page.
-CARD_STYLE = """<style>
-  svg { --type: .73; font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
-  @media (max-width: 390px) { svg { --type: .85; } }
-  @media (max-width: 335px) { svg { --type: 1; } }
-  @supports (font-size: calc(14px * (306px / 100vw))) {
-    svg { --type: min(1, 306px / 100vw); }
-  }
-  text { font-size: calc(11px * var(--type)); }
-  .heading { font-size: calc(22px * var(--type)); }
-  .period { font-size: calc(12px * var(--type)); }
-</style>"""
 
 
 def first_day(end):
@@ -140,10 +128,9 @@ def draw(data, dark=False, color=COLOR):
         f'<rect x="1" y="1" width="338" height="198" rx="5" fill="{background}" stroke="{border}"/>',
         f'<defs><linearGradient id="shade" x2="0%" y2="100%"><stop stop-color="{fill}" stop-opacity=".80"/>'
         f'<stop offset="100%" stop-color="{fill}" stop-opacity=".32"/></linearGradient></defs>',
-        CARD_STYLE,
-        f'<g fill="{text}" font-size="8">',
-        f'<text class="heading" x="30" y="40" font-size="16" fill="{title}">Contributions</text>',
-        '<text class="period" x="311" y="39" text-anchor="end" font-size="9">Last 3 months</text>',
+        f'<g fill="{text}" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="11">',
+        f'<text x="30" y="40" font-size="22" fill="{title}">Contributions</text>',
+        '<text x="311" y="39" text-anchor="end" font-size="12">Last 3 months</text>',
     ]
     for i in range(4):
         y = base - i * (base-top)/3

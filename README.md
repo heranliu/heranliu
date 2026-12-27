@@ -12,11 +12,11 @@ I'm always happy to meet new friends, exchange ideas, and explore collaborations
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img width="49%" src="assets/stats.svg" alt="GitHub stats">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=heranliu&amp;theme=github_dark">
+    <img width="306" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=heranliu&amp;theme=github" alt="GitHub stats">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-    <img width="49%" src="assets/contributions.svg" alt="Weekly GitHub contributions over the last three months">
+    <img width="306" src="assets/contributions.svg" alt="Weekly GitHub contributions over the last three months">
   </picture>
 </p>
