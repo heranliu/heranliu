@@ -1,4 +1,4 @@
-**Hi there!** <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30" alt="Waving hand">
+**Hi there!** <img src="https://cdn.jsdelivr.net/gh/ABSphreak/ABSphreak@master/gifs/Hi.gif" width="30" alt="Waving hand">
 
 I'm **Heran Liu**, a first-year master's student in Computer Technology at **Peking University**, advised by **[Prof. Hui Zhang](https://econ.pku.edu.cn/szdw/zzjs/ybjs/sjjxx/50170econ327512.htm)**. I earned my bachelor's degree from **Renmin University of China**.
 
@@ -16,7 +16,7 @@ I'm always happy to meet new friends, exchange ideas, and explore collaborations
     <img width="306" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=heranliu&amp;theme=github" alt="GitHub stats">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-    <img width="306" src="assets/contributions.svg" alt="Weekly GitHub contributions over the last three months">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/heranliu/heranliu@main/assets/contributions-dark.svg?v=20261227">
+    <img width="306" src="https://cdn.jsdelivr.net/gh/heranliu/heranliu@main/assets/contributions.svg?v=20261227" alt="Weekly GitHub contributions over the last three months">
   </picture>
 </p>

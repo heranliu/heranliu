@@ -147,12 +147,28 @@ def draw(data, dark=False, color=COLOR):
     return "\n".join(svg)+"\n"
 
 
+def update_image_urls(readme, day):
+    # Change only the two image versions, so long-lived browser caches do not
+    # keep yesterday's chart after the daily refresh.
+    base = "https://cdn.jsdelivr.net/gh/heranliu/heranliu@main/assets/"
+    for name in ("contributions.svg", "contributions-dark.svg"):
+        pattern = re.escape(base + name) + r'(?:\?v=\d{8})?(?=")'
+        readme, count = re.subn(pattern, base + name + f"?v={day:%Y%m%d}", readme)
+        if count != 1:
+            raise ValueError(f"Expected one chart URL for {name}")
+    return readme
+
+
 def main():
-    data = weeks(datetime.now(timezone.utc).date())
+    today = datetime.now(timezone.utc).date()
+    data = weeks(today)
+    readme = ASSETS.parent / "README.md"
+    updated = update_image_urls(readme.read_text(encoding="utf-8"), today)
     ASSETS.mkdir(exist_ok=True)
     for dark in [False, True]:
         name = "contributions-dark.svg" if dark else "contributions.svg"
         (ASSETS / name).write_text(draw(data, dark), encoding="utf-8")
+    readme.write_text(updated, encoding="utf-8")
 
 
 if __name__ == "__main__":
