@@ -16,7 +16,7 @@ I'm always happy to meet new friends, exchange ideas, and explore collaborations
     <img width="306" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=heranliu&amp;theme=github" alt="GitHub stats">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/heranliu/heranliu@main/assets/contributions-dark.svg?v=20261227">
-    <img width="306" src="https://cdn.jsdelivr.net/gh/heranliu/heranliu@main/assets/contributions.svg?v=20261227" alt="Weekly GitHub contributions over the last three months">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/heranliu/heranliu@main/assets/contributions-dark.svg?v=20261228">
+    <img width="306" src="https://cdn.jsdelivr.net/gh/heranliu/heranliu@main/assets/contributions.svg?v=20261228" alt="Weekly GitHub contributions over the last three months">
   </picture>
 </p>
